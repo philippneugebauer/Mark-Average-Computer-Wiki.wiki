@@ -6,7 +6,7 @@ Eingesetzte Java-Version: 1.7
 
 Download: tba
 
-*Erstellen eines eigenen Modultabelle:*
+*Erstellen einer eigenen Modultabelle:*
 
 Die Modultabellen sind in XML umgesetzt und sind folgendermaßen strukturiert:
 
