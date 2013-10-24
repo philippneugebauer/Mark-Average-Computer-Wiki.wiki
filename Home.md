@@ -1,0 +1,1 @@
+Welcome to the Mark-Average-Computer-Wiki wiki!
