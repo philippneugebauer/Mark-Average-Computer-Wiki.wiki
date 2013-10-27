@@ -4,7 +4,7 @@ Aktuelle Version: 2.0b
 
 Eingesetzte Java-Version: 1.7
 
-Download: tba
+Download: https://github.com/flippus/Mark-Average-Computer-Wiki/raw/master/rechner20b.jar
 
 *Erstellen einer eigenen Modultabelle:*
 
