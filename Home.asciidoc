@@ -1,6 +1,6 @@
 *Notendurchschnittsrechner-Wiki*
 
-Aktuelle Version: 2.03b
+Aktuelle Version: 2.04b
 
 Eingesetzte Java-Version: 1.7
 
