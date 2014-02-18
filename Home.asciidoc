@@ -1,10 +1,10 @@
 *Notendurchschnittsrechner-Wiki*
 
-Aktuelle Version: 2.04b
+Aktuelle Version: 2.05
 
 Eingesetzte Java-Version: 1.7
 
-Download: https://github.com/flippus/Mark-Average-Computer-Wiki/raw/master/rechner20b.jar
+Download: https://github.com/flippus/Mark-Average-Computer-Wiki/raw/master/rechner20.jar
 
 *Erstellen einer eigenen Modultabelle:*
 
