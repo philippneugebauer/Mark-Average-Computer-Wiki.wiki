@@ -4,7 +4,7 @@ Aktuelle Version: 2.06
 
 Eingesetzte Java-Version: 1.7
 
-Download: https://github.com/flippus/Mark-Average-Computer-Wiki/raw/master/rechner20.jar
+Download: https://github.com/flippus/Mark-Average-Computer-Wiki/raw/master/rechner21.jar
 
 *Erstellen einer eigenen Modultabelle:*
 
