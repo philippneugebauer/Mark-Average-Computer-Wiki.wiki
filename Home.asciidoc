@@ -2,7 +2,7 @@
 
 Aktuelle Version: 2.13
 
-[Changelog](https://github.com/flippus/Mark-Average-Computer-Wiki/wiki/Changelog)
+https://github.com/flippus/Mark-Average-Computer-Wiki/wiki/Changelog[Changelog]
 
 Eingesetzte Java-Version: 1.7
 
