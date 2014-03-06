@@ -1,7 +1,8 @@
 *Notendurchschnittsrechner-Wiki*
 
 Aktuelle Version: 2.13
-https://github.com/flippus/Mark-Average-Computer-Wiki/wiki/Changelog[Changelog]
+
+[Changelog](https://github.com/flippus/Mark-Average-Computer-Wiki/wiki/Changelog)
 
 Eingesetzte Java-Version: 1.7
 
