@@ -1,6 +1,6 @@
 ###### 2.14
 - Table cell moving bugfix
-- Wrong computation of weighted percentage fixed
+- Wrong computation of weighted mark number percentage fixed
 - Empty modulgroups have now 0 Ects
 
 ###### 2.13
