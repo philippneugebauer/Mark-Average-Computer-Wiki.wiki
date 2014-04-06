@@ -1,6 +1,7 @@
 ###### 2.15 (not released yet)
 - Sorting in Ects column works now correctly
 - At reducing is now searched, if there is a worst mark, which is not a gm
+- Counts only marks with more than 0 ects
 
 ###### 2.14
 - Table cell moving bugfix
