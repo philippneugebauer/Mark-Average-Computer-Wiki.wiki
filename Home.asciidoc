@@ -6,7 +6,7 @@ https://github.com/flippus/Mark-Average-Computer-Wiki/wiki/Changelog[Changelog]
 
 Eingesetzte Java-Version: 1.7
 
-Download: https://github.com/flippus/Mark-Average-Computer-Wiki/raw/master/rechner21.jar
+Download: https://github.com/flippus/Mark-Average-Computer-Wiki/releases/download/2.15/rechner21.jar
 
 *Erstellen einer eigenen Modultabelle:*
 
