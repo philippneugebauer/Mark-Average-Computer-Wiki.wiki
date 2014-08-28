@@ -1,6 +1,6 @@
 *Notendurchschnittsrechner-Wiki*
 
-Aktuelle Version: 2.15
+Aktuelle Version: 2.16
 
 https://github.com/flippus/Mark-Average-Computer-Wiki/wiki/Changelog[Changelog]
 
