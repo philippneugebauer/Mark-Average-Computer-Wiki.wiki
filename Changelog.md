@@ -1,3 +1,5 @@
+###### 2.16
+- Fix for percentual ratio of marks in table form
 ###### 2.15
 - Sorting in Ects column works now correctly
 - At reducing is now searched, if there is a worst mark, which is not a gm
