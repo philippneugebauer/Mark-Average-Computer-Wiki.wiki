@@ -1,3 +1,7 @@
+###### 2.2
+- Visualization of average development during studies
+- Ctrl + S is now a supported shortcut to save the file
+
 ###### 2.16
 - Fix for percentual ratio of marks in table form
 
