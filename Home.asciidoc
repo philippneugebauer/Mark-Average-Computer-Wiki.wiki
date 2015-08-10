@@ -41,7 +41,7 @@ Falls es möglich ist, modulgruppenübergreifend ECTS aufzuteilen, muss noch fol
        <item>1</item>
    </modulGroupsOverallReduce>
 
-Dabei steht das erste Item für den Namen der Modulgruppe, der mit der Modulgruppe aus modulGroups komplett übereinstimmen muss. Das Zweite für die maximal mögliche ECTS-Anzahl. Das Dritte ist für eine mögliche Unterscheidung, wenn man ECTS nicht über alle Modulgruppen beliebig verteilen kann. Dann muss man verschiedene Zahlen für die aufeinanderfolgenden Modulgruppenkürzungen verwenden.
+Dabei steht das erste Item für den Namen der Modulgruppe, der mit der Modulgruppe aus modulGroups komplett übereinstimmen muss. Das Zweite für die maximal mögliche ECTS-Anzahl. Das Dritte ist für eine mögliche Unterscheidung, wenn man ECTS nicht über alle Modulgruppen beliebig verteilen kann. Für die verschiedenen Modulgruppenkürzungen verwendet man dann unterschiedliche Zahlen. Die maximal mögliche ECTS-Zahl berechnet man durch den Abzug aller Pflicht-ECTS von den für den Studiengang benötigten ECTS und addiert diese Zahl dann auf die Pflicht-ECTS der betroffenen Modulgruppen.
 
 Als letztes ein komplettes Beispiel einer Modultabelle (Master WI).
 Diesen Inhalt kopiert man in eine Textdatei und benennt die Endung von .txt in .xml um, danach muss nur noch das Programm gestartet und die XML-Datei geladen werden:
