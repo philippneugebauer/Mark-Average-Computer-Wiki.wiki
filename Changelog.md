@@ -2,6 +2,7 @@
 - Fully improved code for publishing and easier maintenaince
 - More intuitive and human-readable XML code
 - More tests
+- Java 8 required due to Lambda expressions
 
 ###### 2.2
 - Visualization of average development during studies
