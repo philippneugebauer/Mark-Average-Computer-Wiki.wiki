@@ -1,3 +1,8 @@
+###### 2.3
+- Fully improved code for publishing and easier maintenaince
+- More intuitive and human-readable XML code
+- More tests
+
 ###### 2.2
 - Visualization of average development during studies
 - Ctrl + S is now a supported shortcut to save the file
