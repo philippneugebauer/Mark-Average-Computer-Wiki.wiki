@@ -10,7 +10,7 @@ Die Modultabellen sind in XML umgesetzt und sind folgendermaßen strukturiert:
 
 Die +id+ steht hierbei für eine generierte Zufallszahl, die das Programm automatisch errechnet. Daran muss nichts geändert werden.
 Das +Kontextstudium+ stellt die Modulgruppe dar, die nicht zum Schnitt zählt und unter diesen Namen vermutlich nur an der WIAI-Fakultät bekannt ist. Falls es so etwas nicht existiert, setzt man den Wert einfach auf +-1+.
-Der +Name+ ist zur einfacheren Unterscheidung und wird später im Menu angezeigt, wenn die Modultabelle geladen ist.
+Der +name+ ist zur einfacheren Unterscheidung und wird später im Menu angezeigt, wenn die Modultabelle geladen ist.
 
 Modulgruppen lassen sich einfach durch einen folgenden Eintrag und in beliebiger Anzahl hinzufügen.
 Das erste Item steht für den Modulgruppennamen, das Zweite für die maximal mögliche ECTS-Anzahl in der Modulgruppe und das Dritte für die minimal nötige ECTS-Anzahl, die aber nicht vorhanden sein muss!
