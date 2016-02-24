@@ -1,0 +1,24 @@
+Diese Seite erklärt die erforderlichen Anpassungen deiner Daten um Version 2.3 nutzen zu können, weil es individuellere Einstellungen erlaubt.
+
+Als erstes müssen die möglichen ECTS-Zahlen deines Studiengangs hinzugefügt werden:
+
+    <ns2:Degrees xmlns:ns2="http://uniba.de/ppn/rechner">
+      <ectsNumbers>6</ectsNumbers>
+      <ectsNumbers>10</ectsNumbers>
+
+Hierbei muss für jede Zahl ein eigener +<ectsNumbers>+-Tag erstellt werden.
+Als nächstes müssen die Subtags von +<modulGroups>+-Tags von +<item>+ entsprechend in +<lowerLimit>+ (falls vorhanden), +<name>+, +<upperLimit>+ umbenannt werden.
+
+      <modulGroups>
+          <lowerLimit>24</lowerLimit>
+          <name>A1 WI</name>
+	  <upperLimit>42</upperLimit>
+      </modulGroups>
+
+Komplizierter wird es bei den +<modulGroupsOverallReduce>+-Tags. Diese waren in Version 2.2 selbst bei derselben Kürzungsgruppe in verschiedene Tags aufgeteilt und wurden mit Hilfe ihrer +id+ identifiziert. Dies wurde nun vereinfacht, so dass jede Gruppe nur noch ein einzelnes Tag hat. Anstelle mehrerer +<modulGroupsOverallReduce>+-Tags für eine Gruppe gibt es nun +<modulGroupNames>+-Tags für die jeweiligen Modulgruppennamen. Schlussendlich muss das +<item>+-Tag zu einem +<upperLimit>+ umbenannt werden.
+
+      <modulGroupsOverallReduce>
+          <modulGroupNames>A3 Seminare</modulGroupNames>
+          <modulGroupNames>A4 Masterarbeit</modulGroupNames>
+          <upperLimit>33</upperLimit>
+      </modulGroupsOverallReduce>
