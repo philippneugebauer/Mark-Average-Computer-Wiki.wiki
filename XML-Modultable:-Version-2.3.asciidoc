@@ -31,7 +31,7 @@ Falls es möglich ist, modulgruppenübergreifend ECTS aufzuteilen, muss außerde
         <upperLimit>30</upperLimit>
    </modulGroupsOverallReduce>
 
-+modulGroupNames+ listen dazu die Namen aller Modulgruppen auf, auf die die entsprechende Anzahl an ECTS verteilt werden kann. Die Namen müssen hierbei zwingend mit den Namen aus den +modulGroups+ übereinstimmen! +upperLimit+ stellt dann wiederum die maximale Anzahl an ECTS dar, die in diesen Modulgruppen eingebracht werden kann. Man berechnet es durch den Abzug aller Pflicht-ECTS von den für den Studiengang benötigten ECTS und addiert diese Zahl dann auf die Pflicht-ECTS der betroffenen Modulgruppen.
++modulGroupNames+ listen dazu die Namen aller Modulgruppen auf, auf die die entsprechende Anzahl an ECTS verteilt werden kann. Die Namen müssen hierbei zwingend mit den Namen aus den +modulGroups+ übereinstimmen! +upperLimit+ stellt dann wiederum die maximale Anzahl an ECTS dar, die in diesen Modulgruppen eingebracht werden kann. Man berechnet es durch den Abzug aller Pflicht-ECTS von den für den Studiengang benötigten ECTS und addiert diese Zahl dann auf die Pflicht-ECTS der betroffenen Modulgruppen. Für jede unterschiedliche mögliche Aufteilung zwischen Modulgruppen benötigt man hierbei ein +<modulGroupsOverallReduce>+-Tag!
 
 Der folgenden XML-Beispielcode repräsentiert eine Modultabelle des Studiengangs Master WI an der Universität Bamberg.
 Diesen Inhalt kann man als Ausgangsbasis in eine Textdatei kopieren, die man dann durch eine Umbenennung der Dateiendung von von .txt in .xml in ein XML-Dokument transformiert. Nach den benötigten Anpassungen, die in den oberen Absätzen erklärt wurden, startet man das Programm und lädt das XML-Dokument:
@@ -69,11 +69,6 @@ Diesen Inhalt kann man als Ausgangsbasis in eine Textdatei kopieren, die man dan
           <modulGroupNames>A1 WI</modulGroupNames>
           <modulGroupNames>A2 AI, Info, BWL</modulGroupNames>
           <upperLimit>54</upperLimit>
-      </modulGroupsOverallReduce>
-      <modulGroupsOverallReduce>
-          <modulGroupNames>A3 Seminare</modulGroupNames>
-          <modulGroupNames>A4 Masterarbeit</modulGroupNames>
-          <upperLimit>33</upperLimit>
       </modulGroupsOverallReduce>
       <name>Ma WI</name>
 </ns2:Degrees>
