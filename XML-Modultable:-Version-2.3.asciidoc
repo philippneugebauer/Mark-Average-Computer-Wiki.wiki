@@ -10,7 +10,7 @@ Im Folgenden wird nun die Erstellung einer Modultabellendatei und die verschiede
       <name>Ma WI</name>
   </ns2:Degrees>
 
-Als ersten listen die +ectsNumbers+ alle möglichen ECTS-Punkte auf, die ein Modul besitzen kann, während die +id+ für eine generierte Zufallszahl steht, die das Programm automatisch berechnet und keiner Anpassung bedarf.
+Als erstes listen die +ectsNumbers+ alle möglichen ECTS-Punkte auf, die ein Modul besitzen kann, während die +id+ für eine generierte Zufallszahl steht, die das Programm automatisch berechnet und keiner Anpassung bedarf.
 Das +kontextstudium+ stellt eine Modulgruppe dar, die nicht für die Durchschnittsberechnung herangezogen wird. Falls die Studienordnung eine solche Modulgruppe nicht vorsieht, setzt man den Wert einfach auf +-1+.
 Der +name+ dient der einfacheren Unterscheidung und wird später im Menu angezeigt, wenn die Modultabelle geladen ist.
 
